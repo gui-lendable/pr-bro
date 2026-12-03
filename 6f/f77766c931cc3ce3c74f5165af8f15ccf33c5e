@@ -1,0 +1,69 @@
+src/tui/app.rs
+  s_6d7dac36d19e6c::t_182b15852e9465 35-36,69-71,133,183,277,281-285,287,291,298-301,303,306,311,324-327,330-337,731-736,809-815,817-827,832-842,844-847
+  s_6d7dac36d19e6c::t_5cf66bd626dcf1 30-34,37-38,67-68,75-77,132,135,182,185,288-290,292,302,304-305,307-310,312-323,338-342
+  s_6d7dac36d19e6c::t_f4f71686bfc6b8 343,724-730,737-753,762-808,875-883
+  s_6d7dac36d19e6c::t_1884d4ace68d0c 828-831
+  s_6d7dac36d19e6c::t_7aedc0acdb98f3 72-74,134,184,278-280,286,293-297,328-329,754-761,816,843,848-874
+  s_6d7dac36d19e6c::t_ad1680e3e0f86d 344
+src/tui/ui.rs
+  s_6d7dac36d19e6c::t_5cf66bd626dcf1 59-63,634-645,649-658,661-674,683-690,696-705
+  s_6d7dac36d19e6c::t_a51bbee81e9b1b 646-648,659-660,675-682,691-695
+  s_6d7dac36d19e6c::t_1884d4ace68d0c 375-387,394,575,602
+  s_6d7dac36d19e6c::t_802f94810aa964 706
+README.md
+  s_6d7dac36d19e6c::t_1884d4ace68d0c 77
+  s_6d7dac36d19e6c::t_83bdb7f54dedf5 76
+src/github/errors.rs
+  s_6d7dac36d19e6c::t_a51bbee81e9b1b 83-123,127,130,146,148-151,175-178,180-186,281-298
+  s_6d7dac36d19e6c::t_4736d39d3ea981 215,224,304-305
+  s_6d7dac36d19e6c::t_2303884775e098 1-82,124-126,128-129,131-145,147,152-174,179,187-204,209-212,217,226-239,248-252,257-260,265-268,273-276,299-303,306-308
+  s_6d7dac36d19e6c::t_897e6e796cc7fe 205-208,213-214,216,218-223,225,240-247,253-256,261-264,269-272,277-280
+src/tui/mod.rs
+  s_6d7dac36d19e6c::t_83bdb7f54dedf5 256-258
+  s_6d7dac36d19e6c::t_5f29675af3bbcd 260
+  s_6d7dac36d19e6c::t_7aedc0acdb98f3 253
+  s_6d7dac36d19e6c::t_f8e080bbd85a36 243-245,247-249
+  s_6d7dac36d19e6c::t_5cf66bd626dcf1 98,100,152-154,250,267-285
+  s_6d7dac36d19e6c::t_1884d4ace68d0c 156-159,161
+  s_6d7dac36d19e6c::t_182b15852e9465 252,254-255,259,333-334
+  s_6d7dac36d19e6c::t_83b95521a54235 160
+  s_6d7dac36d19e6c::t_0c57da699689bf 251
+  s_6d7dac36d19e6c::t_14f4fccf83a49e 335
+src/fetch.rs
+  s_6d7dac36d19e6c::t_fa4d07268c23e5 28-32,36-64,77,93,136-137,145-146,149,156
+  s_6d7dac36d19e6c::t_5cf66bd626dcf1 240-245
+  s_6d7dac36d19e6c::t_a51bbee81e9b1b 138-139,142-144,147
+  s_6d7dac36d19e6c::t_7aedc0acdb98f3 33-35,140-141,148
+src/github/mod.rs
+  s_6d7dac36d19e6c::t_897e6e796cc7fe 3
+src/config/init.rs
+  s_6d7dac36d19e6c::t_182b15852e9465 363
+src/config/schema.rs
+  s_6d7dac36d19e6c::t_7aedc0acdb98f3 38-40
+  s_6d7dac36d19e6c::t_182b15852e9465 37,41-43
+docs/configuration.md
+  s_6d7dac36d19e6c::t_1884d4ace68d0c 21-22,302-303,305,311-314,316-320,322
+  s_6d7dac36d19e6c::t_83bdb7f54dedf5 20,304,306-310,315,321,323
+  s_6d7dac36d19e6c::t_f76fa73bbfda6f 324
+src/main.rs
+  s_6d7dac36d19e6c::t_fa4d07268c23e5 353
+src/github/search.rs
+  s_6d7dac36d19e6c::t_a51bbee81e9b1b 70,88,91
+  s_6d7dac36d19e6c::t_897e6e796cc7fe 72-80,82-87,89-90,92-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6ff77766c931cc3ce3c74f5165af8f15ccf33c5e",
+  "prompts": {},
+  "sessions": {
+    "s_6d7dac36d19e6c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2225f607-97f9-4cce-b670-a338dc2b0deb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Guilherme Donato <257302383+gui-lendable@users.noreply.github.com>"
+    }
+  }
+}
